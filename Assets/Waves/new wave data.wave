@@ -1,0 +1,16 @@
+{
+  "EnemyPrefab": {
+    "_type": "gameobject",
+    "prefab": "prefabs/enemymoving.prefab"
+  },
+  "EnemyCount": 10,
+  "Delay": 2000,
+  "InitialDelay": 1,
+  "Path": [
+    "0,10",
+    "0,20",
+    "0,0"
+  ],
+  "__references": [],
+  "__version": 0
+}

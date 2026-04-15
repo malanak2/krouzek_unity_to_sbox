@@ -1,0 +1,448 @@
+{
+  "__guid": "775a04b4-3090-45c1-8ec9-d2691a5a2646",
+  "GameObjects": [
+    {
+      "__guid": "55b50bb7-2afe-4381-adcb-c49b36634c3d",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Main Camera",
+      "Position": "-300,0,100",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.CameraComponent",
+          "__guid": "89137bf9-019b-48e6-9f70-b3c0d9f7c9e3",
+          "__enabled": true,
+          "Flags": 0,
+          "BackgroundColor": "0.33333,0.46275,0.52157,1",
+          "ClearFlags": "All",
+          "EnablePostProcessing": true,
+          "FieldOfView": 60,
+          "FovAxis": "Horizontal",
+          "IsMainCamera": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Orthographic": true,
+          "OrthographicHeight": 1204,
+          "PostProcessAnchor": null,
+          "Priority": 1,
+          "RenderExcludeTags": "",
+          "RenderTags": "",
+          "RenderTexture": null,
+          "TargetEye": "None",
+          "Viewport": "0,0,1,1",
+          "ZFar": 10000,
+          "ZNear": 10
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "0b3009c2-1c64-484f-8c08-ff4f12bad8b1",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Directional Light",
+      "Position": "0,0,200",
+      "Rotation": "-0.2459842,0.5938582,0.2931525,0.7077327",
+      "Scale": "1,1,1",
+      "Tags": "light_directional,light",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.DirectionalLight",
+          "__guid": "156b081b-887e-48ac-81a7-3223b2a18df3",
+          "__enabled": true,
+          "Flags": 0,
+          "FogMode": "Enabled",
+          "FogStrength": 1,
+          "LightColor": "0.91373,0.98039,1,1",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "ShadowBias": 0.0005,
+          "ShadowCascadeCount": 4,
+          "ShadowCascadeSplitRatio": 0.91,
+          "ShadowHardness": 0,
+          "Shadows": true,
+          "SkyColor": "0,0,0,0",
+          "Visualizer": {}
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "90667bba-96e5-458e-b3f2-1a637fa30155",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "2D Skybox",
+      "Position": "-206.722,-6.714088,129.0695",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "skybox",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.SkyBox2D",
+          "__guid": "93428e46-fe63-4c49-a58a-586ee6ccff9b",
+          "__enabled": true,
+          "Flags": 0,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "SkyIndirectLighting": true,
+          "SkyMaterial": "materials/skybox/skybox_dark_01.vmat",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "49714b45-5f44-4ea3-8c70-dd9be6f9c2b6",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Object",
+      "Position": "-206.722,-6.714088,129.0695",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": []
+    },
+    {
+      "__guid": "a174cb55-0849-4f6b-90ed-ef99d7cad020",
+      "__version": 2,
+      "__Prefab": "prefabs/bounds.prefab",
+      "__PrefabInstancePatch": {
+        "AddedObjects": [],
+        "RemovedObjects": [],
+        "PropertyOverrides": [
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "cf6626e2-ba09-44fd-9c78-a818a90d8b1b"
+            },
+            "Property": "Name",
+            "Value": "Bounds"
+          },
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "cf6626e2-ba09-44fd-9c78-a818a90d8b1b"
+            },
+            "Property": "Tags",
+            "Value": "wall"
+          },
+          {
+            "Target": {
+              "Type": "Component",
+              "IdValue": "1b05d2d5-c427-4bef-ac67-6f9a28687fa7"
+            },
+            "Property": "Static",
+            "Value": true
+          },
+          {
+            "Target": {
+              "Type": "Component",
+              "IdValue": "5b9b6283-3e2e-41a3-aa5f-471109d4940f"
+            },
+            "Property": "Static",
+            "Value": true
+          },
+          {
+            "Target": {
+              "Type": "Component",
+              "IdValue": "81b6a41f-97ef-44a8-9a70-44b1c1306293"
+            },
+            "Property": "Static",
+            "Value": true
+          },
+          {
+            "Target": {
+              "Type": "Component",
+              "IdValue": "26c6dfc9-6b37-4739-b267-82b5d2c31ed3"
+            },
+            "Property": "Static",
+            "Value": true
+          }
+        ],
+        "MovedObjects": []
+      },
+      "__PrefabIdToInstanceId": {
+        "cf6626e2-ba09-44fd-9c78-a818a90d8b1b": "a174cb55-0849-4f6b-90ed-ef99d7cad020",
+        "ca436955-8f4d-445d-80ae-5e1518ecae3e": "ffd0b79a-d3e5-43ae-8c40-3483e3c3159c",
+        "07f80819-52ae-4df5-8010-84a7083a650a": "11504192-0a25-406f-9ce3-f1dc59077760",
+        "1b05d2d5-c427-4bef-ac67-6f9a28687fa7": "cc889539-f31d-4d0e-944f-690b7894f126",
+        "66a1fe8d-4062-4a82-b252-0c78b89cde1f": "68fb31ee-2914-459a-be53-12255aea2204",
+        "6a983e68-0897-44c3-a6d2-cd86d6fac0dd": "88b56da8-8ea9-4115-a302-12e4ffdce0c4",
+        "5b9b6283-3e2e-41a3-aa5f-471109d4940f": "f312dc29-9a7c-4a9b-bf11-9265d983dfb3",
+        "33ceb664-b530-434a-bce1-c19d1a2f97b9": "e41a5363-e30f-4d2d-b3c2-845183c38e8c",
+        "f6ed84d2-5483-47ad-830e-503920a4e887": "fb5cbbf6-039a-4692-ae7f-3048940a85d9",
+        "81b6a41f-97ef-44a8-9a70-44b1c1306293": "d535e12d-fa97-4a51-a5fb-fcc826607062",
+        "a4e0441d-9d1f-4437-b0d7-631a78417df1": "504575d3-a398-48b8-bccc-2a6394478bd5",
+        "a969c4c7-c527-487c-b14d-31fe7b766218": "35573dd7-c714-4586-849f-0979d81ebca6",
+        "26c6dfc9-6b37-4739-b267-82b5d2c31ed3": "6c8a5eac-b36e-4551-b0c0-ba162fb1b02f"
+      }
+    },
+    {
+      "__guid": "fae2f1a7-dd34-48c8-b889-23e948005608",
+      "__version": 2,
+      "__Prefab": "prefabs/player.prefab",
+      "__PrefabInstancePatch": {
+        "AddedObjects": [
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "c0ace0a7-8dc9-45bc-9760-555b1b3e9087"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "975dfec2-fa8f-4232-bce4-f3db0206b697"
+            },
+            "PreviousElement": {
+              "Type": "Component",
+              "IdValue": "b0409bb7-cfea-4be6-aa35-70abb019cdfb"
+            },
+            "ContainerProperty": "Components",
+            "IsContainerArray": true,
+            "Data": {
+              "__type": "ShipController",
+              "__guid": "c0ace0a7-8dc9-45bc-9760-555b1b3e9087",
+              "__enabled": true,
+              "Flags": 0,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "projectilePool": null,
+              "rb": {
+                "_type": "component",
+                "component_id": "b0409bb7-cfea-4be6-aa35-70abb019cdfb",
+                "go": "975dfec2-fa8f-4232-bce4-f3db0206b697",
+                "component_type": "Rigidbody"
+              },
+              "speed": 10
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "17827751-1449-4976-886f-5afee8bf9613"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "975dfec2-fa8f-4232-bce4-f3db0206b697"
+            },
+            "PreviousElement": {
+              "Type": "Component",
+              "IdValue": "c0ace0a7-8dc9-45bc-9760-555b1b3e9087"
+            },
+            "ContainerProperty": "Components",
+            "IsContainerArray": true,
+            "Data": {
+              "__type": "Sandbox.BoxCollider",
+              "__guid": "17827751-1449-4976-886f-5afee8bf9613",
+              "__enabled": true,
+              "Flags": 0,
+              "Center": "0,0,0",
+              "ColliderFlags": 0,
+              "Elasticity": null,
+              "Friction": null,
+              "IsTrigger": false,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "OnObjectTriggerEnter": null,
+              "OnObjectTriggerExit": null,
+              "OnTriggerEnter": null,
+              "OnTriggerExit": null,
+              "RollingResistance": null,
+              "Scale": "50,50,50",
+              "Static": false,
+              "Surface": null,
+              "SurfaceVelocity": "0,0,0"
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "55c19f2d-01f6-406b-9dd3-8014c3497990"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "975dfec2-fa8f-4232-bce4-f3db0206b697"
+            },
+            "PreviousElement": {
+              "Type": "Component",
+              "IdValue": "17827751-1449-4976-886f-5afee8bf9613"
+            },
+            "ContainerProperty": "Components",
+            "IsContainerArray": true,
+            "Data": {
+              "__type": "Player",
+              "__guid": "55c19f2d-01f6-406b-9dd3-8014c3497990",
+              "__enabled": true,
+              "Flags": 0,
+              "health": 100,
+              "maxHealth": 100,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null
+            }
+          }
+        ],
+        "RemovedObjects": [
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "e3c160a8-dcee-460e-8303-53ffa545823d"
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "7e0d6805-5a55-4f18-b7a4-e8db4ffd1308"
+            }
+          }
+        ],
+        "PropertyOverrides": [],
+        "MovedObjects": [
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "b0409bb7-cfea-4be6-aa35-70abb019cdfb"
+            },
+            "NewParent": {
+              "Type": "GameObject",
+              "IdValue": "975dfec2-fa8f-4232-bce4-f3db0206b697"
+            },
+            "NewContainerProperty": "Components",
+            "IsNewContainerArray": true,
+            "NewPreviousElement": {
+              "Type": "Component",
+              "IdValue": "f50fd035-38eb-4ce8-8d79-48b050d68071"
+            }
+          }
+        ]
+      },
+      "__PrefabIdToInstanceId": {
+        "975dfec2-fa8f-4232-bce4-f3db0206b697": "fae2f1a7-dd34-48c8-b889-23e948005608",
+        "f50fd035-38eb-4ce8-8d79-48b050d68071": "6b2e2d87-18e7-48a9-8f7a-3b7c90069480",
+        "75114c29-972f-4d6f-8cc7-0bfa42d4df9f": "bf50bf54-eb5a-410c-a1b5-00d7213c2c02",
+        "b0409bb7-cfea-4be6-aa35-70abb019cdfb": "dd81323b-5cf9-467c-829a-cdcddc434308",
+        "18110666-ecd8-4336-86e9-a5bf5ed2d5b4": "b1138fac-b4a0-42d8-88a3-1144f4e6d97b"
+      }
+    },
+    {
+      "__guid": "9404a1eb-3307-4531-93c5-d524536ea764",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Spawner",
+      "Position": "0,96.07113,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Spawner",
+          "__guid": "afa7b02b-cc17-45f2-9c44-454c490d417f",
+          "__enabled": true,
+          "Flags": 0,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "waves": [
+            "waves/new wave data.wave",
+            "waves/new wave data.wave",
+            "waves/new wave data.wave"
+          ]
+        }
+      ],
+      "Children": []
+    }
+  ],
+  "SceneProperties": {
+    "NetworkInterpolation": true,
+    "TimeScale": 1,
+    "WantsSystemScene": true,
+    "Metadata": {},
+    "NavMesh": {
+      "Enabled": false,
+      "IncludeStaticBodies": true,
+      "IncludeKeyframedBodies": true,
+      "EditorAutoUpdate": false,
+      "AgentHeight": 64,
+      "AgentRadius": 16,
+      "AgentStepSize": 18,
+      "AgentMaxSlope": 40,
+      "ExcludedBodies": "",
+      "IncludedBodies": "",
+      "CustomBounds": false
+    },
+    "GameObjectSystems": {
+      "Sandbox.Clutter.ClutterGridSystem": {
+        "Storage": {
+          "$blob": "5bcd6852-eb6c-4994-bc30-a2e24a4fac35"
+        }
+      },
+      "Sandbox.MovieMaker.MovieRecorderSystem": {
+        "DisableClientRecording": false
+      }
+    }
+  },
+  "ResourceVersion": 3,
+  "Title": null,
+  "Description": null,
+  "__references": [],
+  "__version": 3
+}
